@@ -1,0 +1,59 @@
+[
+  {
+    "id": "ce456571-36a3-4641-a629-6ecadcd0fae9",
+    "items": [
+      {
+        "productId": "p1",
+        "name": "Robusta Banana",
+        "price": 60,
+        "quantity": 1
+      }
+    ],
+    "subtotal": 60,
+    "deliveryFee": 40,
+    "total": 100,
+    "status": "placed",
+    "payment": {
+      "method": "UPI",
+      "status": "completed",
+      "transactionId": "PAY_UPI_1795761478115_2G74Q",
+      "paidAt": "2026-11-27T06:37:59.324Z"
+    },
+    "customer": {
+      "name": "Aarav Sharma",
+      "phone": "+91 98765 43210",
+      "address": "Flat 402, Lotus Residency, 12th Main, Indiranagar",
+      "city": "Bengaluru",
+      "pincode": "560038"
+    },
+    "createdAt": "2026-11-27T06:37:59.324Z"
+  },
+  {
+    "id": "bd13d41b-81b9-4fc0-aac0-a46b51e45eee",
+    "items": [
+      {
+        "productId": "p2",
+        "name": "Shimla Red Apple",
+        "price": 180,
+        "quantity": 1
+      }
+    ],
+    "total": 180,
+    "status": "placed",
+    "createdAt": "2026-11-23T13:50:26.970Z"
+  },
+  {
+    "id": "1af45906-2b6b-41f2-af23-632e791fd5cb",
+    "items": [
+      {
+        "productId": "p3",
+        "name": "Mango",
+        "price": 3.99,
+        "quantity": 1
+      }
+    ],
+    "total": 3.99,
+    "status": "placed",
+    "createdAt": "2026-11-23T09:57:50.153Z"
+  }
+]

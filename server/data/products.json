@@ -1,0 +1,146 @@
+[
+  {
+    "id": "p1",
+    "name": "Robusta Banana",
+    "category": "Fruits",
+    "price": 60,
+    "image": "https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=600&q=80",
+    "stock": 79,
+    "unit": "dozen"
+  },
+  {
+    "id": "p2",
+    "name": "Shimla Red Apple",
+    "category": "Fruits",
+    "price": 180,
+    "image": "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?auto=format&fit=crop&w=600&q=80",
+    "stock": 59,
+    "unit": "kg"
+  },
+  {
+    "id": "p3",
+    "name": "Alphonso Mango",
+    "category": "Fruits",
+    "price": 250,
+    "image": "https://images.unsplash.com/photo-1553279768-865429fa0078?auto=format&fit=crop&w=600&q=80",
+    "stock": 40,
+    "unit": "kg"
+  },
+  {
+    "id": "p4",
+    "name": "Organic Red Carrot",
+    "category": "Vegetables",
+    "price": 50,
+    "image": "https://images.unsplash.com/photo-1598170845058-32b9d6a5c317?auto=format&fit=crop&w=600&q=80",
+    "stock": 70,
+    "unit": "500g"
+  },
+  {
+    "id": "p5",
+    "name": "Fresh Broccoli",
+    "category": "Vegetables",
+    "price": 85,
+    "image": "https://images.unsplash.com/photo-1459411621453-7b03977f4bfc?auto=format&fit=crop&w=600&q=80",
+    "stock": 35,
+    "unit": "piece"
+  },
+  {
+    "id": "p6",
+    "name": "Tender Baby Spinach (Palak)",
+    "category": "Vegetables",
+    "price": 40,
+    "image": "https://images.unsplash.com/photo-1576045057995-568f588f82fb?auto=format&fit=crop&w=600&q=80",
+    "stock": 50,
+    "unit": "bunch"
+  },
+  {
+    "id": "p7",
+    "name": "Farm Fresh Whole Milk",
+    "category": "Dairy",
+    "price": 68,
+    "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=600&q=80",
+    "stock": 45,
+    "unit": "litre"
+  },
+  {
+    "id": "p8",
+    "name": "Artisanal Cheddar Cheese",
+    "category": "Dairy",
+    "price": 220,
+    "image": "https://images.unsplash.com/photo-1618164435735-413d3b066c9a?auto=format&fit=crop&w=600&q=80",
+    "stock": 30,
+    "unit": "200g block"
+  },
+  {
+    "id": "p9",
+    "name": "Natural Greek Yogurt",
+    "category": "Dairy",
+    "price": 95,
+    "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=600&q=80",
+    "stock": 55,
+    "unit": "cup"
+  },
+  {
+    "id": "p10",
+    "name": "Artisan Sourdough Bread",
+    "category": "Bakery",
+    "price": 140,
+    "image": "https://images.unsplash.com/photo-1589367920969-ab8e050bbb04?auto=format&fit=crop&w=600&q=80",
+    "stock": 25,
+    "unit": "loaf"
+  },
+  {
+    "id": "p11",
+    "name": "Butter Croissant",
+    "category": "Bakery",
+    "price": 75,
+    "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=600&q=80",
+    "stock": 40,
+    "unit": "piece"
+  },
+  {
+    "id": "p12",
+    "name": "Cold-Pressed Orange Juice",
+    "category": "Beverages",
+    "price": 120,
+    "image": "https://images.unsplash.com/photo-1621506289937-a8e4df240d0b?auto=format&fit=crop&w=600&q=80",
+    "stock": 30,
+    "unit": "1L bottle"
+  },
+  {
+    "id": "p13",
+    "name": "Sparkling Mineral Water",
+    "category": "Beverages",
+    "price": 60,
+    "image": "https://images.unsplash.com/photo-1560023907-5f339617ea30?auto=format&fit=crop&w=600&q=80",
+    "stock": 60,
+    "unit": "750ml"
+  },
+  {
+    "id": "p14",
+    "name": "Crispy Herb Potato Chips",
+    "category": "Snacks",
+    "price": 40,
+    "image": "https://images.unsplash.com/photo-1566478989037-eec170784d0b?auto=format&fit=crop&w=600&q=80",
+    "stock": 50,
+    "unit": "pack"
+  },
+  {
+    "id": "p15",
+    "name": "Honey & Almond Granola Bar",
+    "category": "Snacks",
+    "price": 55,
+    "image": "https://images.unsplash.com/photo-1622484212850-eb596d769edc?auto=format&fit=crop&w=600&q=80",
+    "stock": 65,
+    "unit": "bar"
+  },
+  {
+    "id": "p16",
+    "name": "Roasted Mixed Dry Fruits",
+    "category": "Snacks",
+    "price": 290,
+    "image": "https://images.unsplash.com/photo-1536591375315-1b8ea00109fa?auto=format&fit=crop&w=600&q=80",
+    "stock": 35,
+    "unit": "250g pack"
+  }
+]

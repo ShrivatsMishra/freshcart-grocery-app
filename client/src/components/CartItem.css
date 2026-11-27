@@ -1,0 +1,139 @@
+.cart-item-card-pro {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 18px;
+  background: rgba(18, 43, 33, 0.65);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(82, 183, 136, 0.2);
+  border-radius: 18px;
+  transition: all 0.2s ease;
+}
+
+.cart-item-card-pro:hover {
+  border-color: rgba(82, 183, 136, 0.4);
+  background: rgba(18, 43, 33, 0.85);
+}
+
+.cart-item-img-pro {
+  width: 70px;
+  height: 70px;
+  border-radius: 14px;
+  object-fit: cover;
+  background: #081c15;
+  flex-shrink: 0;
+}
+
+.cart-item-info-pro {
+  flex: 1;
+  min-width: 0;
+}
+
+.cart-item-cat-pro {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #74c69d;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.cart-item-title-pro {
+  margin: 2px 0 4px 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #f8f9fa;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.cart-item-unit-price-pro {
+  font-size: 0.82rem;
+  color: #95d5b2;
+}
+
+.cart-item-right-pro {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.cart-item-stepper-pro {
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(82, 183, 136, 0.25);
+  border-radius: 12px;
+  padding: 3px;
+}
+
+.pro-step-btn {
+  width: 26px;
+  height: 26px;
+  border-radius: 8px;
+  background: transparent;
+  border: none;
+  color: #d8f3dc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.pro-step-btn:hover:not(:disabled) {
+  background: rgba(82, 183, 136, 0.35);
+  color: #fff;
+}
+
+.pro-step-btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.pro-step-val {
+  width: 26px;
+  text-align: center;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.cart-item-subtotal-pro {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #52b788;
+  min-width: 65px;
+  text-align: right;
+}
+
+.cart-item-del-btn-pro {
+  background: rgba(230, 57, 70, 0.1);
+  border: 1px solid rgba(230, 57, 70, 0.25);
+  color: #ffb4a2;
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.cart-item-del-btn-pro:hover {
+  background: #e63946;
+  color: #fff;
+  border-color: #e63946;
+}
+
+@media (max-width: 600px) {
+  .cart-item-card-pro {
+    flex-wrap: wrap;
+  }
+  .cart-item-right-pro {
+    width: 100%;
+    justify-content: space-between;
+  }
+}

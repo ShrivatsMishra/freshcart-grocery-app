@@ -1,0 +1,16 @@
+{
+  "name": "FreshCart — Artisanal Grocery Market",
+  "short_name": "FreshCart",
+  "description": "Farm-fresh groceries delivered fast with instant UPI, Card & COD checkout.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#051610",
+  "theme_color": "#08281C",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
